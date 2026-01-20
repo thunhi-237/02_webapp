@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tạo Web App Tự Động Hóa Mọi Thứ - Anh Lập Trình</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css?v=20251223_140342" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css?v=20251223_140342">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="Anh Lập Trình" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <span class="logo-text" style="display:none;">Anh Lập Trình</span>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-menu">
+                <a href="#home">Trang chủ</a>
+                <a href="#about">Về Anh Lập Trình</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-tagline">
+                <h2>THỰC HÀNH TRƯỚC - LÝ THUYẾT SAU, VƯỚNG ĐÂU - GỠ ĐÓ</h2>
+            </div>
+            <h1 class="hero-title">Tạo Web App Tự Động Hóa Mọi Thứ - Excel, PDF, AI Chatbot, Hình Ảnh Và Hơn Thế Nữa</h1>
+            <p class="hero-subtitle">Dành cho: Người làm văn phòng, chủ doanh nghiệp nhỏ, dân tay ngang, người yêu thích tự động hóa công việc — đặc biệt là những ai đã đi làm và muốn tự tạo nhanh ứng dụng để nâng cao hiệu suất công việc của chính mình.</p>
+            <p class="hero-description">Chương trình giúp bạn tạo ứng dụng web chỉ trong vài phút. Bạn có thể chia sẻ ứng dụng này cho bất kỳ ai trên thế giới — chỉ cần gửi một đường link. Nói một từ thôi: CỰC SƯỚNG!</p>
+            <p class="hero-description">Mình không có nhu cầu trở thành lập trình viên chuyên nghiệp đâu vì mình đã có công việc chính rồi. Mình chỉ cần áp dụng lập trình vào công việc hàng ngày để nâng cao hiệu quả công việc hiện tại — miễn sao ứng dụng được là được. Mình muốn học nhanh nhất có thể, không muốn cài đặt lằng nhằng, muốn tạo ứng dụng xong có thể xuất thành Web App miễn phí — để ở đâu, máy tính nào mình cũng xài được, hoặc đồng nghiệp cũng có thể xài luôn. Chỉ vậy thôi.</p>
+            <a href="#register" class="cta-button">Đăng Ký Ngay</a>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <section class="main-content">
+        <div class="container">
+            <div class="content-block">
+                <p class="highlight-quote" style="font-size: 20px; line-height: 1.8; margin-bottom: 25px; text-align: justify; color: #00786a; font-weight: 600;">"Thời đại mới: Tạo ứng dụng bằng AI – lập trình viên trung bình bị đào thải không thương tiếc. Nhưng cơ hội vàng lại thuộc về những người CHƯA BAO GIỜ BIẾT CODE! Không cần kinh nghiệm, không cần kiến thức nền tảng – chỉ cần 'ra lệnh' cho AI. Người giỏi dùng AI như hổ mọc cánh. Người tay ngang chưa biết gì nhưng dùng AI? Đó là phép màu biến 'không thành có'."</p>
+                
+                <p>Không cần kiến thức về Python hay khoa học máy tính, không cần am hiểu về lập trình — chỉ cần giải quyết công việc một cách nhanh chóng. Nhờ vào công cụ AI, ai cũng có thể làm được.</p>
+                
+                <p>Mình từng làm xây dựng, nơi mà công việc bị hối thúc liên tục — cái gì cũng gấp, gấp, "mai phải có cho anh nhé", không có thì chậm tiến độ, đền hợp đồng đủ kiểu, ôi muôn vàn áp lực. Mình từng tìm nhiều ứng dụng hay phần mềm để hỗ trợ công việc nhưng xin thua, vì thật sự công việc của mỗi cá nhân, tập thể hay đặc thù ngành nghề đều có đặc thù riêng — không ai giống ai cả. Thế rồi mình bắt đầu tìm hiểu về Python, một ngôn ngữ lập trình phổ biến nhất hiện nay, được đánh giá là đơn giản, dễ sử dụng, cộng đồng người dùng lớn. Thế nhưng thật sự mình không đủ kiên nhẫn để học, vì quá nhiều thứ phải lo — ví dụ như cơm áo gạo tiền. Nhưng cuối cùng mình đã tìm ra giải pháp — đó là dùng Cursor AI để ra lệnh cho AI tự viết code Python rồi tạo luôn app web để sử dụng. Cursor AI được đánh giá là ứng dụng xịn nhất hiện nay hỗ trợ lập trình, nó hỗ trợ anh em toàn bộ dự án — chỉ cần ra lệnh thôi, ôi sướng làm sao.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Use Section -->
+    <section class="course-content">
+        <div class="container">
+            <h2 class="section-title">Chương Trình Có Gì Khác Biệt ? Tại Sao Anh Em Nên Chọn Chương Trình Này ?</h2>
+            
+            <div class="content-section">
+                <p>Anh em còn nhớ giai đoạn anh em bắt đầu một công việc mới không? Cái giai đoạn mà người ta hay gọi là "thử việc", anh em luôn phải vật vã làm quen với công việc mới, môi trường mới, mọi thứ gần như bắt đầu từ số 0 — thật là khó khăn, vất vả giai đoạn đầu mọi người nhỉ. Mình đã từng trải qua, bị đồng nghiệp cũ bắt nạt, bị sếp la là chuyện rất bình thường, thậm chí bị "sỉ nhục" giữa đám đông cũng là chuyện thường, vì chúng ta gần như không biết gì nên làm sai là điều khó tránh khỏi. Nhưng rồi thì sao? Anh em chỉ cần 1–2 tháng là dần nắm bắt được công việc, và rồi mọi thứ chả "khó" như anh em vẫn nghĩ, đều được chúng ta làm chủ. Vậy tại sao anh em lại nhanh tiếp thu công việc như vậy? Nhưng khi để chúng ta tự học một kỹ thuật chuyên môn nào đó thì lại "khó" như lên trời?</p>
+                
+                <p>Đơn giản là vì khi "thử việc" anh em bắt đầu làm luôn, vướng thì chúng ta nhờ sự hỗ trợ của đồng nghiệp, của sếp, thế là mới đầu hơi vất vả xíu, nhưng với cách học vướng đâu gỡ đó, dần dần anh em quen việc và ngộ ra chả có gì khó cả.</p>
+                
+                <p>Cách học trong khóa học cũng vậy, cứ thực hành trước, đừng lo lắng quá nhiều các bạn, đừng nghĩ nó cao siêu, ghê gớm, miễn sao bạn xài được ứng dụng, bạn làm quen với nó trước đã, làm ra kết quả đã, tạo ra được nhiều ứng dụng bằng AI, để tạo ra được nhiều ứng dụng bằng AI, để anh em trân trọng hơn, học tập hiệu quả hơn anh em nhé.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You Will Learn Section -->
+    <section class="course-content">
+        <div class="container">
+            <h2 class="section-title">Cụ Thể Là Chương Trình Sẽ Hướng Dẫn Bạn Học Gì ?</h2>
+            
+            <div class="content-section">
+                <h3>Chương trình giúp bạn tạo ứng dụng web chỉ trong vài phút</h3>
+                <p>Bạn có thể chia sẻ ứng dụng này cho bất kỳ ai trên thế giới — chỉ cần gửi một đường link. Bạn sẽ học cách:</p>
+                
+                <p>Tất cả các kỹ thuật này bạn có thể áp dụng ngay và luôn cho công việc của mình</p>
+                
+                <h3>Sử dụng Cursor AI để tạo ứng dụng</h3>
+                <p>Cursor AI được đánh giá là ứng dụng xịn nhất hiện nay hỗ trợ lập trình, nó hỗ trợ anh em toàn bộ dự án — chỉ cần ra lệnh thôi. Bạn sẽ học cách sử dụng Cursor AI để:</p>
+                
+                <p>Tạo ứng dụng web chỉ trong vài phút, không cần kiến thức về Python hay khoa học máy tính, không cần am hiểu về lập trình — chỉ cần giải quyết công việc một cách nhanh chóng. Nhờ vào công cụ AI, ai cũng có thể làm được.</p>
+                
+                <p>Và bạn cũng có thể xuất thành Web App miễn phí — để ở đâu, máy tính nào mình cũng xài được, hoặc đồng nghiệp cũng có thể xài luôn.</p>
+                
+                <p class="highlight-green">Để tham gia chương trình này anh em không cần kiến thức về lập trình nhé (chỉ cần biết cách sử dụng máy tính cơ bản, mình sẽ hướng dẫn từ đầu cách cài đặt Cursor AI, cách sử dụng Cursor AI để tạo ứng dụng...)</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="app-showcase">
+        <div class="container">
+            <div class="app-showcase-inner">
+                <h3>Và dưới đây là một số ứng dụng web app mà tôi sẽ hướng dẫn các bạn tạo ra trong chương trình này (bắt đầu từ con số 0):</h3>
+
+                <div class="app-list">
+                    <div class="app-item">
+                        <div class="app-icon">01</div>
+                        <div class="app-content">
+                            <h4>Đọc PDF Scan, Hình Ảnh (Tích Hợp A.I)</h4>
+                            <!-- Video YouTube cho mobile -->
+                            <div class="app-video-mobile">
+                                <div class="video-wrapper">
+                                    <iframe src="https://www.youtube.com/embed/Ag8KeWuhAxw"
+                                            title="Đọc PDF Scan, Hình Ảnh (Tích Hợp A.I)"
+                                            frameborder="0"
+                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                            referrerpolicy="strict-origin-when-cross-origin"
+                                            allowfullscreen></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="app-item">
+                        <div class="app-icon">02</div>
+                        <div class="app-content">
+                            <h4>Tạo Chatbot</h4>
+                            <!-- Video YouTube cho mobile -->
+                            <div class="app-video-mobile">
+                                <div class="video-wrapper">
+                                    <iframe src="https://www.youtube.com/embed/x9PTN_5F-qk?start=14"
+                                            title="Tạo Chatbot"
+                                            frameborder="0"
+                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                            referrerpolicy="strict-origin-when-cross-origin"
+                                            allowfullscreen></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="app-item">
+                        <div class="app-icon">03</div>
+                        <div class="app-content">
+                            <h4>Ứng Dụng Tự Động Nhập Liệu</h4>
+                            <!-- Video YouTube cho mobile -->
+                            <div class="app-video-mobile">
+                                <div class="video-wrapper">
+                                    <iframe src="https://www.youtube.com/embed/O6oyxUiKtlo"
+                                            title="Ứng Dụng Tự Động Nhập Liệu"
+                                            frameborder="0"
+                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                            referrerpolicy="strict-origin-when-cross-origin"
+                                            allowfullscreen></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Video demo các ứng dụng web app -->
+                <div class="video-section">
+                    <div class="video-grid">
+                        <div class="video-item">
+                            <div class="video-wrapper">
+                                <iframe src="https://www.youtube.com/embed/Ag8KeWuhAxw"
+                                        title="Đọc PDF Scan, Hình Ảnh (Tích Hợp A.I)"
+                                        frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen></iframe>
+                            </div>
+                        </div>
+
+                        <div class="video-item">
+                            <div class="video-wrapper">
+                                <iframe src="https://www.youtube.com/embed/x9PTN_5F-qk?start=14"
+                                        title="Tạo Chatbot"
+                                        frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen></iframe>
+                            </div>
+                        </div>
+
+                        <div class="video-item">
+                            <div class="video-wrapper">
+                                <iframe src="https://www.youtube.com/embed/O6oyxUiKtlo"
+                                        title="Ứng Dụng Tự Động Nhập Liệu"
+                                        frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Method Section -->
+    <section class="learning-method">
+        <div class="container">
+            <h2 class="section-title">Cách Thức Học Tập Hoàn Toàn Khác Biệt</h2>
+            <p style="margin-bottom: 30px; text-align: justify; font-weight: 600; color: #00786a; font-size: 20px;">Cứ ứng dụng vào công việc đi, vướng thì gỡ</p>
+            
+            <div class="method-steps">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Đầu tiên anh em học qua video trước</h4>
+                        <p>Giúp anh em rảnh giờ nào cày giờ đó với những kỹ thuật mình hướng dẫn</p>
+                    </div>
+                </div>
+                
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>Tiếp theo ứng dụng ngay vào công việc của chính bản thân</h4>
+                        <p>Học theo phương châm "Cứ ứng dụng vào công việc, vướng thì gỡ". Anh em sẽ áp dụng ngay những gì học được để tạo chương trình theo ý tưởng của chính mình muốn viết để tự động hóa công việc, vướng đâu gỡ đó (hướng dẫn anh em qua zalo, video và zoom, ultraview) miễn sao hoàn thành được chương trình chính anh em muốn.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="warning-note">
+                <p><strong>Lưu ý:</strong> không phải anh em nào cũng phù hợp với cách học này vì giai đoạn đầu học tập khá vật vã, đơn giản là bạn chưa quen với automation thôi. Rất nhiều người ứng dụng rất hiệu quả vào công việc nhưng cũng có người đứt gánh giữa đường, nên nếu anh em không học được thì cũng đừng "phốt" tui lùa gà.</p>
+                <p>Khóa học vừa học vừa update để phù hợp với anh em chúng ta nên nội dung bài giảng sẽ thay đổi liên tục</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructor Section -->
+    <section class="instructor" id="about">
+        <div class="container">
+            <h2 class="section-title">Tôi là ai ?</h2>
+            
+            <div class="instructor-card">
+                <div class="instructor-wrapper">
+                    <div class="instructor-image">
+                        <img src="ALT.png" alt="Anh Lập Trình - Nhuần" class="instructor-photo">
+                    </div>
+                    <div class="instructor-content">
+                        <p>Tôi <strong>NHUẦN</strong> và là người sáng lập PYAN và Thương hiệu Anh Lập Trình.</p>
+                        
+                        <p>Phương pháp giảng dạy là "Cứ ứng dụng vào công việc đi, vướng thì gỡ," nhấn mạnh việc thực hành trước, sau đó giải quyết vấn đề khi gặp phải. Phương pháp này khuyến khích học viên bắt đầu ngay với các tác vụ thực tế, dù chưa hiểu rõ lý thuyết, vì qua quá trình làm việc, lý thuyết sẽ dần dần sáng tỏ, kệ mợ mọi thứ đi.</p>
+                        
+                        <p>Tôi giúp bạn tạo ra các chương trình phục vụ công việc của chính các bạn mà không cần biết lập trình thông qua các nền tảng nổi tiếng nhất hiện nay Cursor Và Python</p>
+                        
+                        <p><strong>Phải nhấn mạnh rằng:</strong></p>
+                        <p>Tôi không phải là chuyên gia dạy làm giàu, mà là người chuyên về tự động hóa công việc với AI.</p>
+                    </div>
+                </div>
+                <div class="instructor-content-bottom">
+                    <p>Tôi bắt đầu khởi nghiệp vào năm 2020, khi còn là một nhân viên văn phòng bình thường tại một công ty xây dựng. Công việc lặp đi lặp lại khiến tôi chán nản, và mặc dù đã có tuổi, tôi vẫn chưa từng được sếp cân nhắc vào những vị trí cao hơn. Điều đó khiến tôi cảm thấy ngại ngùng, đặc biệt là khi làm việc chung với các đồng nghiệp trẻ hơn, năng động hơn.</p>
+                    
+                    <p>Tôi hiểu rằng mình không thể mãi như thế. Thật lòng mà nói, nếu nghỉ rồi quay lại, chắc cũng chẳng có công ty nào chịu nhận tôi hoặc sẽ chỉ trả mức lương ngang với sinh viên mới ra trường. Vậy nên tôi quyết định liều một phen khởi nghiệp với tinh thần không còn đường lùi.</p>
+                    
+                    <h3 style="color: #00786a; margin-top: 30px; margin-bottom: 15px;">Những khó khăn trong giai đoạn đầu khởi nghiệp</h3>
+                    <p>Ban đầu, tôi gặp vô vàn khó khăn. Những câu hỏi liên tục xuất hiện trong đầu:</p>
+                    <ul class="techniques-list">
+                        <li>Tại sao tôi học yếu?</li>
+                        <li>Tại sao khi làm việc tôi lại thấy chuyên môn của mình quá kém?</li>
+                        <li>Vì sao mãi không thấy sự phát triển nào?</li>
+                    </ul>
+                    <p>Rồi tôi nhận ra nguyên nhân: Tôi không phù hợp với cách học truyền thống. Chính lối học tập cũ kỹ đó đã kìm hãm sự phát triển của tôi. Thay vì tiếp tục mắc kẹt, tôi bắt đầu bứt phá với cách học mới:</p>
+                    <p style="font-weight: 600; color: #00786a; font-size: 18px;">"Cứ ứng dụng vào công việc, vướng thì gỡ"</p>
+                    
+                    <h3 style="color: #00786a; margin-top: 30px; margin-bottom: 15px;">Bước ngoặt cuộc đời</h3>
+                    <p>Cuộc đời tôi gần như thay đổi 180 độ khi tôi áp dụng cách học này vào công việc và phát triển kỹ năng. Nhờ đó, tôi tự tin hơn, hiểu rõ hơn về năng lực của mình, và từng bước xây dựng được sự nghiệp riêng.</p>
+                    
+                    <p>Trong khóa học này, tôi sẽ chia sẻ với anh em chính những kinh nghiệm đó. Mỗi bài giảng, mỗi video sẽ là những hướng dẫn chi tiết, thực tế, giúp bạn tự động hóa công việc và nâng cao hiệu quả giống như cách tôi đã làm và rèn luyện cho anh em cách học mới vô cùng hiệu quả và thực dụng này.</p>
+                    
+                    <p>Nếu anh em muốn tìm hiểu thêm về tôi trước khi tham gia khóa học, hãy ghé thăm kênh YouTube và fanpage của tôi. Hy vọng những gì tôi chia sẻ sẽ giúp bạn tìm được con đường phát triển của riêng mình!</p>
+                    
+                    <p class="instructor-summary"><strong>P.S:</strong> Giọng của tôi hơi nặng (gốc Nghệ An), có thể sẽ khó nghe với một số anh em. Tuy nhiên, tôi luôn nỗ lực bù đắp điểm yếu này bằng cách hỗ trợ anh em tối đa trong các dự án tự động hóa công việc và hướng dẫn các kỹ năng tự học, giúp anh em tự tin "bơi" mà không phải phụ thuộc vào tôi hay bất kỳ ai.</p>
+                    
+                    <p style="margin-top: 25px; font-weight: 600; color: #00786a;">Nếu anh em đã xác định đăng ký thì nhập thông tin rồi chuyển khoản để vào học luôn. Đừng vì tiếc một khoản đầu tư, sợ bị lừa rồi trì hoãn ngày này qua ngày khác, cuối cùng không học được gì cả. Có chút tài chính, anh em cũng có động lực cày hơn, học cho ra kết quả, học cho đáng đồng tiền mình bỏ ra. Nếu sợ bên mình lừa đảo, vui lòng kéo xuống bên dưới để xem kênh YouTube (có lộ mặt), thông tin công ty rồi hãy chuyển khoản.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="register">
+        <div class="container">
+            <div class="pricing-card">
+                <form class="registration-form" id="registrationForm">
+                    <h2 class="pricing-title-before-form">Học phí: 1450K cho 5 anh em nhanh nhất hôm nay</h2>
+                    <p class="pricing-note">(phí sẽ tăng dần từng ngày)</p>
+                    <p class="guarantee-text">✅ Hoàn tiền trong vòng 07 ngày (không hỏi lý do)</p>
+                    <p class="guarantee-text">Nếu phát hiện chém gió không như quảng cáo chấp nhận phạt gấp 02 lần học phí</p>
+                    <div class="form-group">
+                        <label for="name">Họ Và Tên</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Của Bạn *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Số Điện Thoại *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Nhập Số Điện Thoại" required>
+                    </div>
+                    <button type="submit" class="submit-btn">Đăng Ký Ngay</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <h2>Tự Động Hóa Cuộc Sống Với AI</h2>
+            <h3 class="footer-motto">Cứ ứng dụng vào công việc đi,<br>vướng thì gỡ</h3>
+            <div class="contact-info">
+                <p><strong>Công Ty TNHH Anh Lập Trình</strong></p>
+                <p><strong>Mã số thuế:</strong> 0318822989</p>
+                <p><strong>Điện thoại:</strong> 0914972102</p>
+                <p><strong>Email:</strong> Contact@anhlaptrinh.vn</p>
+                <p><strong>Địa chỉ:</strong> Lầu 5: Toà Nhà ST. MORITZ, 1014 Phạm Văn Đồng, P, Thủ Đức, Thành phố Hồ Chí Minh</p>
+            </div>
+            
+            <!-- Social Media Links -->
+            <div class="social-links">
+                <h4>Kết nối với chúng tôi</h4>
+                <div class="social-icons-row">
+                    <a href="https://www.youtube.com/@pyanpython" target="_blank" rel="noopener noreferrer" class="social-link youtube-link">
+                        <span class="social-icon"><i class="fab fa-youtube"></i></span>
+                        <span class="social-text">Anh Lập Trình</span>
+                    </a>
+                    <a href="https://www.facebook.com/tudonghoanocode/" target="_blank" rel="noopener noreferrer" class="social-link facebook-link">
+                        <span class="social-icon"><i class="fab fa-facebook-f"></i></span>
+                        <span class="social-text">Anh Lập Trình</span>
+                    </a>
+                    <a href="https://www.facebook.com/pythonchonguoilon/" target="_blank" rel="noopener noreferrer" class="social-link facebook-link">
+                        <span class="social-icon"><i class="fab fa-facebook-f"></i></span>
+                        <span class="social-text">Anh Lập Trình - Trợ Lý A.I</span>
+                    </a>
+                    <a href="https://www.facebook.com/PythonVBARevitExcelAutocad/" target="_blank" rel="noopener noreferrer" class="social-link facebook-link">
+                        <span class="social-icon"><i class="fab fa-facebook-f"></i></span>
+                        <span class="social-text">Anh Lập Trình - Python</span>
+                    </a>
+                </div>
+            </div>
+            
+            <p class="copyright">&copy; 2024. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- EmailJS Library -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js?v=20251223_140342"></script>
+    <!-- Email Config -->
+    <script src="email-config.js?v=20251223_140342"></script>
+    <!-- n8n Webhook Config -->
+    <script src="n8n-config.js?v=20251223_140342"></script>
+    <script src="script.js?v=20251223_140342"></script>
+</body>
+</html>
+
